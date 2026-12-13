@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env
+*.duckdb
+*.duckdb.wal
+data/*.jsonl
+data/*.parquet
+model/
+models/
+wandb/
+outputs/
+*.log
+

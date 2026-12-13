@@ -1,0 +1,9 @@
+{
+  "test_questions": 133,
+  "database": "fixtures/warehouse.duckdb",
+  "metric": "execution_accuracy",
+  "order_semantics": "order-insensitive unless SQL contains ORDER BY",
+  "models": [],
+  "status": "not_run",
+  "note": "No base or tuned model metrics have been fabricated or claimed."
+}
